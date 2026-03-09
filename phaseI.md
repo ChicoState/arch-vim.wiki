@@ -2,11 +2,13 @@
 
 ## Introduction
 
-!!! Describe the general problem that the project is trying to solve and the focus of this interval of work !!!
+Early computer science students often face a steep and intimidating learning curve when introduced to terminal based text editors like Vim. This struggle frequently leads to academic friction in systems programming courses. The focus of this work interval is to evaluate current educational tools and understand the specific points of frustration that prevent students from moving beyond basic text editing into efficient development.
 
 ## Methods
 
-!!! Describe research methods you used to discover new insights, which explains the purpose of each. Provide enough detail that someone would be able to faithfully reproduce your research. Only include research methods in here, not design documents/techniques/artifacts !!!
+Competitive Heuristic Evaluation: We audited the OpenVim interactive tutorial using Nielsen’s usability principles. We specifically focused on how the system communicates its current state and prevents errors during the learning process to see if it meets the needs of a novice.
+
+Observational User Testing: We watched three university students attempt to navigate a file and edit text using a standard terminal environment. We recorded where they stalled, which commands caused confusion, and how often they had to resort to external search engines to finish a simple task.
 
 ## Findings
 
