@@ -6,9 +6,9 @@ Early computer science students often face a steep and intimidating learning cur
 
 ## Methods
 
-Competitive Heuristic Evaluation: We audited the OpenVim interactive tutorial using Nielsen’s usability principles. We specifically focused on how the system communicates its current state and prevents errors during the learning process to see if it meets the needs of a novice.
+Competitive Heuristic Evaluation: Examining the OpenVim interactive tutorial using Nielsen’s usability principles, we focused on how the system communicates its current state and prevents errors during the learning process to see if it meets the needs of a novice.
 
-Observational User Testing: We watched three university students attempt to navigate a file and edit text using a standard terminal environment. We recorded where they stalled, which commands caused confusion, and how often they had to resort to external search engines to finish a simple task.
+Observational User Testing: We tried to navigate a file and edit text using a standard terminal environment. We took note of the hang-ups, which commands caused confusion, and how often we had to resort to external search engines to finish a simple task.
 
 ## Findings
 
@@ -22,4 +22,4 @@ The findings suggest that a successful tool must prioritize visibility of system
 
 ## Caveats
 
-This research was limited to a small group of students from a single academic department which might not represent all learner backgrounds. We also assumed that a web based interface is the best medium for this training, though some users might prefer a native application. Finally, our research does not yet account for how different keyboard layouts might impact the speed of learning these specific command patterns.
+This research was limited to a small group of students, which might not represent all learner backgrounds. We also assumed that a web based interface is the best medium for this training, though some users might prefer a native application. Finally, our research does not yet account for how different keyboard layouts might impact the speed of learning these specific command patterns.
