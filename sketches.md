@@ -1,1 +1,1 @@
-[annotated-IMG_0776.jpeg (1).pdf](https://github.com/user-attachments/files/25833783/annotated-IMG_0776.jpeg.1.pdf)
+<img width="934" height="701" alt="Screenshot (39)" src="https://github.com/user-attachments/assets/f6c4db45-079b-42d8-849f-4e9b052f2b09" />
