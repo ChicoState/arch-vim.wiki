@@ -12,12 +12,14 @@ Observational User Testing: We watched three university students attempt to navi
 
 ## Findings
 
-!!! For each research method, detail each of the findings to clarify new discoveries of users' needs !!!
+Heuristic Evaluation: We discovered that existing tools often fail to provide a clear exit strategy for users who accidentally enter the wrong mode. There is also a significant lack of immediate feedback when a user makes a mistake in a complex command sequence, leaving them unsure of what went wrong.
+
+User Testing: Students consistently expressed a fear of losing work or being unable to return to a stable state once they left a standard text editor. Most participants relied on basic arrow keys rather than efficient Vim motions because they lacked a low pressure environment to build the necessary muscle memory.
 
 ## Conclusions
 
-!!! Discoveries derived from the methods and their findings. Interpret how the findings translate into new insights into UX design recommendations. Describe those recommendations and how they should shape future work. In this section, include the new design recommendations based on the latest user insights. !!!
+The findings suggest that a successful tool must prioritize visibility of system status and easy error recovery. We recommend implementing a persistent mode indicator that changes the visual theme of the site to drastically reduce mode confusion. Additionally, we propose an adaptive drill system that mirrors the flow of a typing tutor to turn command memorization into a game. Future work should focus on integrating these visual cues into a seamless sandbox that feels like a real terminal but acts like a supportive coach.
 
 ## Caveats
 
-!!! Considerations and/or limitations to the methods you chose and the findings/conclusions drawn from them. In other words, give warnings if there are limitations to your research such as not being able to find enough users of a particular demographic, the methods not being able to expose certain information, assumptions you made, etc. !!!
+This research was limited to a small group of students from a single academic department which might not represent all learner backgrounds. We also assumed that a web based interface is the best medium for this training, though some users might prefer a native application. Finally, our research does not yet account for how different keyboard layouts might impact the speed of learning these specific command patterns.
