@@ -21,6 +21,7 @@ Feeling slower than peers who already know Vim
 
 
 Freddy Murk:
+<img width="436" height="436" alt="image" src="https://github.com/user-attachments/assets/6796cc0a-f2fd-477b-bca4-a559d2de95ad" />
 
 Demographics: Age 45 Male Orlando Florida
 Experience: Electrician who worked with programming PLC  
