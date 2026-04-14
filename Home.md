@@ -1,6 +1,6 @@
 # Arch Vim
 
-!!!Brief introduction to the project and the problem it is intended to solve!!!
+A basic tutorial app for Vim that teaches beginners how to use its keyboard-based controls, including switching between modes and navigating text efficiently.
 
 ## UX Team Members
 
