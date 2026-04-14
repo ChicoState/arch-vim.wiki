@@ -52,7 +52,16 @@ Design ideas and early concepts were influenced by these findings:
 
 **Executive Summary**
 
-!!!Put phase II Executive Summary here!!!
+- Users struggle more with confusion and lack of guidance than with Vim itself  
+- Cognitive walkthroughs showed problems with modes, navigation, and knowing what to do next  
+- Lack of feedback makes users unsure if they are doing things correctly  
+- Beginners need more step-by-step guidance and clearer instructions  
+- Setup issues can discourage users early on  
+- Design should focus on:
+  - Clear mode indicators  
+  - Immediate feedback  
+  - Guided, step-by-step learning  
+  - A low-pressure environment for practice  
 
 [Full phase II report](phaseII/)
 
