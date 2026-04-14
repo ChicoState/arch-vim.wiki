@@ -19,7 +19,32 @@ A basic tutorial app for Vim that teaches beginners how to use its keyboard-base
 
 **Executive Summary**
 
-!!!Put phase I Executive Summary here!!!
+Competitive analysis and testing revealed several key user challenges:
+
+Initial research and design focused on understanding how beginner students learn Vim and identifying ways to make the learning process less frustrating and more approachable.
+
+### Key Findings
+Competitive analysis and testing revealed several user challenges:
+- Existing tools like OpenVim do not clearly show what mode the user is in, leading to confusion  
+- Lack of feedback when mistakes are made, making it hard for users to understand what went wrong  
+- Fear of losing work or getting stuck, causing users to avoid efficient Vim commands  
+
+### Heuristic Evaluation
+Heuristic evaluation highlighted both strengths and weaknesses:
+- **Strength:** Interactive tutorials provide guided practice for beginners  
+- **Weakness:** Poor visibility of system status and limited error recovery support  
+
+### User Insights
+New personas and scenarios reflect these user experience needs:
+- Beginners who feel overwhelmed by Vim’s modes and commands  
+- Users who need a safe, low-pressure environment to practice without fear of failure  
+- Learners who benefit from repetition and guided feedback to build confidence  
+
+### Design Direction
+Design ideas and early concepts were influenced by these findings:
+- Clear visual mode indicators to reduce confusion  
+- Adaptive drill-based practice similar to typing tutors  
+- A sandbox-style environment that feels like a real terminal but provides guidance and support  
 
 [Full phase I report](phaseI/)
 
