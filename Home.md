@@ -5,14 +5,14 @@ A basic tutorial app for Vim that teaches beginners how to use its keyboard-base
 ## UX Team Members
 
 * **[Bogachan Karabiyik](!!!URL to Person A's published UX journal!!!)** - Phase1 introduction and methods
-* **[Anwaar Khan](https://chicostate.github.io/ux-aakhan10/)** - !!!List of Person B's primary contributions!!!
+* **[Anwaar Khan](https://chicostate.github.io/ux-aakhan10/)** - Wireframes and Phase2 report
 * **[!!!Person C name!!!](!!!URL to Person C's published UX journal!!!)** - !!!List of Person C's primary contributions!!!
 
 # User-Centered Design Artifacts
 
 * [Personas and Scenarios](personas/)
 * [Sketches and Diagrams](sketches/)
-* [Wireframes](#) - Coming Soon
+* [Wireframes](Wireframes/)
 * [Prototype](#) - Coming Soon
 
 # Phase I: Analyzing Users, Competitors, and Initial Designs
