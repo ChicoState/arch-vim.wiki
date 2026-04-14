@@ -52,16 +52,23 @@ Design ideas and early concepts were influenced by these findings:
 
 **Executive Summary**
 
-- Users struggle more with confusion and lack of guidance than with Vim itself  
-- Cognitive walkthroughs showed problems with modes, navigation, and knowing what to do next  
-- Lack of feedback makes users unsure if they are doing things correctly  
-- Beginners need more step-by-step guidance and clearer instructions  
-- Setup issues can discourage users early on  
-- Design should focus on:
-  - Clear mode indicators  
-  - Immediate feedback  
-  - Guided, step-by-step learning  
-  - A low-pressure environment for practice  
+This phase focused on refining the Arch Vim platform based on insights from cognitive walkthroughs and informal feedback.
+
+Cognitive walkthroughs revealed several usability issues:
+- Users struggled with understanding what to do next during tasks  
+- Confusion around Vim modes and how to switch between them  
+- Lack of feedback made it difficult to know if actions were successful  
+
+Informal feedback from students highlighted additional concerns:
+- The interface did not provide enough guidance for beginners  
+- Some features were unclear or not intuitive  
+- Technical setup issues could discourage users early  
+
+New insights influenced updates to design artifacts:
+- Emphasis on clearer navigation and step-by-step task flow  
+- Addition of visual indicators to improve mode awareness  
+- Improved feedback to help users understand their actions  
+- Wireframes updated to better reflect user flow and reduce confusion  
 
 [Full phase II report](phaseII/)
 
