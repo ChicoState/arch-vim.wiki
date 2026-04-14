@@ -5,7 +5,7 @@
 ## UX Team Members
 
 * **[Bogachan Karabiyik](!!!URL to Person A's published UX journal!!!)** - Phase1 introduction and methods
-* **[!!!Person B name!!!](!!!URL to Person B's published UX journal!!!)** - !!!List of Person B's primary contributions!!!
+* **[Anwaar Khan](https://chicostate.github.io/ux-aakhan10/)** - !!!List of Person B's primary contributions!!!
 * **[!!!Person C name!!!](!!!URL to Person C's published UX journal!!!)** - !!!List of Person C's primary contributions!!!
 
 # User-Centered Design Artifacts
