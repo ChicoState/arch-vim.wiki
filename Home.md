@@ -76,6 +76,7 @@ New insights influenced updates to design artifacts:
 
 **Executive Summary**
 
-!!!Put phase II Executive Summary here!!!
+Phase III evaluated the Arch Vim prototype with two beginner-to-intermediate participants in moderated, in-person sessions using a think-aloud protocol; four additional sessions are scheduled to reach the planned n=6. All four tasks were completed successfully by every participant, with average ease scores of 4.9/5 across tasks, but satisfaction dropped to 3/5 on the two tasks where the system failed to confirm task completion or surface a non-obvious feature (the search workflow and the quit step). The strongest, most replicable recommendation is to add explicit "task complete" feedback at the end of each level — both participants independently flagged this in nearly identical language. The authentic terminal-style interface was the most-cited positive in both sessions and should be preserved as the product's central design choice. These conclusions are directional rather than definitive: with only two sessions in the data, the remaining four are needed before any recommendation should be treated as final.
+
 
 [Full phase III report](phaseIII/)
